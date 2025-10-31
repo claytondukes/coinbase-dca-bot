@@ -1,5 +1,4 @@
-schedule.json*
-schedule-test.json*
+schedule*.json*
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
